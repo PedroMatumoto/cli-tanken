@@ -1,0 +1,23 @@
+{
+  "name": "tanken",
+  "bin": {
+    "tanken": "./cli.ts"
+  },
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/figlet": "^1.7.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "commander": "^15.0.0",
+    "figlet": "^1.11.2"
+  }
+}
